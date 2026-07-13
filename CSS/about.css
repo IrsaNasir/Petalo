@@ -1,5 +1,10 @@
  /* ===== About Us Section ===== */
-
+.about-wrap {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
 .about-section .section-title {
     background-color: #fdeef2;
     padding: 8px 20px;

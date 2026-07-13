@@ -1,0 +1,70 @@
+ /* ===== Review Page ===== */
+.review-page {
+    padding: 60px;
+    background-color: #ffffff;
+}
+
+.page-subtitle {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    margin-top: -25px;
+    margin-bottom: 35px;
+}
+.reviews {
+    padding: 60px;
+    background-color: #ffffff;
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.review-card {
+    background-color: #fdeef2;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.stars {
+    margin-bottom: 15px;
+}
+
+.stars i {
+    color: #e75480;
+    font-size: 14px;
+    margin-right: 3px;
+}
+
+.review-text {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.reviewer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.reviewer img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.reviewer h5 {
+    font-size: 15px;
+    color: #2d2d2d;
+    margin-bottom: 2px;
+}
+
+.reviewer p {
+    font-size: 12px;
+    color: #999;
+}

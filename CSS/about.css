@@ -1,0 +1,76 @@
+ /* ===== About Us Section ===== */
+.about-section {
+    padding: 60px;
+    background-color: #ffffff;
+}
+
+.about-section .section-title {
+    background-color: #fdeef2;
+    padding: 8px 20px;
+    border-radius: 4px;
+    text-align: center;
+    max-width: 500%;
+    margin: 0 auto 40px auto;
+}
+
+.about-wrap {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.about-images {
+    flex: 1;
+    min-width: 300px;
+    max-width: 420px;
+}
+
+.collage-wrap {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+.img-top,
+.img-bottom {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.collage-text {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 14px 0;
+    text-transform: uppercase;
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-text h3 {
+    font-size: 26px;
+    color: #2d2d2d;
+    margin-bottom: 18px;
+}
+
+.about-text p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
